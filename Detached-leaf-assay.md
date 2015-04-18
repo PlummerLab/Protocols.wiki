@@ -21,6 +21,6 @@ Response should appear after 8 days.
 
 ## References
 
-<a id="Conolly2002"></a>Conolly, Joshua Jeremy. 2002. “Fluorescence Phenotyping of _Venturia inaequalis_ Resistance in Apple.” MSc thesis, University of Auckland.
+<a name="Conolly2002"></a>Conolly, Joshua Jeremy. 2002. “Fluorescence Phenotyping of _Venturia inaequalis_ Resistance in Apple.” MSc thesis, University of Auckland.
 
-<a id="Nicholson1972"></a>Nicholson, R. L., S. Van Scoyoc, J Kuc, and E. B. Williams. 1972. “Response of Detached Apple Leaves to _Venturia inaequalis_.” _Phytopathology_ 63: 649–50. doi:[10.1094/Phyto-63-649](http://dx.doi.org/10.1094/Phyto-63-649).
+<a name="Nicholson1972"></a>Nicholson, R. L., S. Van Scoyoc, J Kuc, and E. B. Williams. 1972. “Response of Detached Apple Leaves to _Venturia inaequalis_.” _Phytopathology_ 63: 649–50. doi:[10.1094/Phyto-63-649](http://dx.doi.org/10.1094/Phyto-63-649).
