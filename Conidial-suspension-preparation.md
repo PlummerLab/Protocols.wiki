@@ -51,6 +51,6 @@ Based on Parker et al. [\(1995\)](#Parker1995).
 
 ## References
 
-<a id="Parker1995"></a>Parker, D.M., U.W. Hilber, M. Bodmer, F.D. Smith, C. Yao, and W. Köller. 1995. “Production and Transformation of Conidia of Venturia Inaequalis.” _Phytopathology_ 85: 87–91. doi:[10.1094/Phyto-85-87](http://dx.doi.org/10.1094/Phyto-85-87).
+<a name="Parker1995"></a>Parker, D.M., U.W. Hilber, M. Bodmer, F.D. Smith, C. Yao, and W. Köller. 1995. “Production and Transformation of Conidia of Venturia Inaequalis.” _Phytopathology_ 85: 87–91. doi:[10.1094/Phyto-85-87](http://dx.doi.org/10.1094/Phyto-85-87).
 
-<a id="Win2003"></a>Win, Joe. 2003. “Molecular Quest for Avirulence Factors in _Venturia Inaequalis_.” PhD thesis, University of Auckland.
+<a name="Win2003"></a>Win, Joe. 2003. “Molecular Quest for Avirulence Factors in _Venturia Inaequalis_.” PhD thesis, University of Auckland.
