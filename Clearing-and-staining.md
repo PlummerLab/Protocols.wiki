@@ -41,4 +41,4 @@ Mount the stained leaf pieces in/on a permanent mounting medium.
 
 <a id="Bruzzese1983"></a>Bruzzese, E., and S. Hasan. 1983. “A Whole Leaf Clearing and Staining Technique for Host Specificity Studies of Rust Fungi.” _Plant Pathology_ 32 (3): 335–38. doi: [10.1111/j.1365-3059.1983.tb02841.x](http://dx.doi.org/10.1111/j.1365-3059.1983.tb02841.x). <http://doi.wiley.com/10.1111/j.1365-3059.1983.tb02841.x>
 
-<a id="Morawetz2013"></a>Morawetz, Jeffery J. 2013. “A Clearing Protocol for Whole Tissues: An Example Using Haustoria of Orobanchaceae.” _Applications in Plant Sciences_ 1 (1): apps.1200361.  doi:[10.3732/apps.1200361](http://dx.doi.org/10.3732/apps.1200361)
+<a name="Morawetz2013"></a>Morawetz, Jeffery J. 2013. “A Clearing Protocol for Whole Tissues: An Example Using Haustoria of Orobanchaceae.” _Applications in Plant Sciences_ 1 (1): apps.1200361.  doi:[10.3732/apps.1200361](http://dx.doi.org/10.3732/apps.1200361)
