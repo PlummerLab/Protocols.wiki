@@ -1,5 +1,3 @@
-# Clearing and staining
-
 Based on the clearing and staining procedure described in Bruzzese and Hasan [\(1983\)](#Bruzzese1983).
 
 
