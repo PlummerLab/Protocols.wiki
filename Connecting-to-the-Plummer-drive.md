@@ -22,6 +22,7 @@ Where `x` is the name of the drive that you want to map to, or in Unix run as:
     sudo mount -t cifs //rdfs.ltu.edu.au/labs/Botany/Kim_Plummer <where to mount> -o rw,uid=<your user id>,user=<latrobe username>,password=<latrobe password,domain=<STUDENTS or STAFF>
 
 Just replace `<...>` with something appropriate without the brackets.
+Make sure that your mount path is an absolute path.
 
 
 ## Connecting from home
