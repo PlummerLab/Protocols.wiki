@@ -84,5 +84,27 @@ Finally, in `step03` we have sent off the PCR product for sanger sequencing and 
 
 Hopefully this makes sense to people.
 
+
+## File naming guidelines
+
+Don't use spaces in filenames, use `underscores_to_indicate_spaces` or use `CamelCaseToSeparateWords`.
+
+
+## File formats
+
+Data should be stored as plain text files wherever possible.
+Rather than saving your tables as an excel spreadsheet, save it as a [CSV]() (or similar) file.
+Microsoft word (.docx or .doc) is never an acceptable data storage format.
+
+Use utf8 text encoding for all of your plain text documents when you have a choice.
+This is the current standard encoding in computing and will guarantee that everyone can read the file.
+For most applications this will be the default encoding, but some programs (like excel) _might_ save to CSV using an older format such as ANSI.
+Likewise, if you try to view a CSV file in excel and it looks like gibberish, make sure that you set the encoding to utf8 when reading the file.
+
+Obviously, for things like BAM files you don't necessarily need to convert them to SAM format for storage (though it might be worth considering).
+
+
+## Finally
+
 This is still a messy draft.
-Feel free to change what you like.
+Please feel free to change what you like.
