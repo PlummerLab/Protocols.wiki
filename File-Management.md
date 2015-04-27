@@ -43,7 +43,7 @@ For example `20150427-MyGreatProject` would be a good project folder name.
 Note that the start-date is arbitrary, it is simply meant to keep the folders ordered chronologically and to avoid naming conflicts (there are only so many short titles).
 If you don't remember the start-date, simply use todays date, it isn't too important.
 
-Project folders have a standard structure shown below.
+Project folders have a standard structure as shown below.
 
 ```
 20150427-ExampleProject
@@ -63,3 +63,6 @@ Project folders have a standard structure shown below.
     ├── atg123_sequenced.fasta
     └── atg123_sequenced.fasta.txt
 ```
+
+This sample project involves a PCR amplification followed by sanger sequencing.
+In the base folder we have a `README.txt` file which describes 
