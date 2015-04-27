@@ -65,4 +65,24 @@ Project folders have a standard structure as shown below.
 ```
 
 This sample project involves a PCR amplification followed by sanger sequencing.
-In the base folder we have a `README.txt` file which describes 
+In the base folder we have a `README.txt` file which briefly describes the project, what the organisms are, and where you can find out more (papers, theses, lab books etc).
+
+In the `data` folder there is the result of a previous project (a genome), and another file with `.txt` appended to it.
+`my_genome.fasta.txt` describes what my_genome.fasta is and where it has come from (which project, which collaborator, which website).
+These `*.txt` files are used in the same way throughout the project to describe data and results.
+They are named like this so that it is easy to tell which file they refer to.
+
+In `step01` we have the results of step 1. 
+We have designed some primers to amplify atg123.
+in `step01/atg123_primers.fasta.txt` we describe how we designed the primers (maybe you used some software, or you want to note the T<sub>M</sub> of the pairs.
+In this folder you might also have raw output from PRIMER3 or possible primer dimers each labelled with their own `*.txt` file.
+
+In `step02` we have amplified atg123 and visualised it in a gel.
+Gel images count as data, so include it and add a `*.txt` file.
+
+Finally, in `step03` we have sent off the PCR product for sanger sequencing and have included the returned results.
+
+Hopefully this makes sense to people.
+
+This is still a messy draft.
+Feel free to change what you like.
