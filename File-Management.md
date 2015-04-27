@@ -1,4 +1,4 @@
-# File Management in the Plummer lab.
+File Management guidelines in Kim Plummer's research group.
 
-//rdfs.ltu.edu.au/labs/Botany/Kim_Plummer for unix or:
-\\rdfs\LABS\Botany\Kim_Plummer for windows
+The primary file storage service is the La Trobe [research data storage](http://www.latrobe.edu.au/eresearch/services/storage)\(rdfs\) system.
+For instructions on connecting to the rdfs drive see the 'Connecting to the Plummer Drive' protocol.
