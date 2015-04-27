@@ -1,4 +1,65 @@
-File Management guidelines in Kim Plummer's research group.
+Here we describe the file naming and organisation standards used by Kim Plummer's research group.
+The bottom line of this document is to address the following concerns:
 
-The primary file storage service is the La Trobe [research data storage](http://www.latrobe.edu.au/eresearch/services/storage)\(rdfs\) system.
-For instructions on connecting to the rdfs drive see the 'Connecting to the Plummer Drive' protocol.
+- If you don't know what a file is, you can't use it
+- If no one else knows what your data is, they can't use it
+- If your data is not organised well, it will probably get lost
+
+The solution is to treat your data exactly as if it were a biological sample.
+These guidelines demonstrate how you and other members of the Plummer research group can:
+
+- Label data well
+- Know where data is kept
+- Keep data safe
+
+The benefits of this standard relies on everyone **adhering to them**, so please do.
+
+
+## File storage
+
+The primary file storage service is the La Trobe [research data storage](http://www.latrobe.edu.au/eresearch/services/storage) \(rdfs\) system.
+For instructions on connecting to the rdfs drive see the 'Connecting to the Plummer drive' protocol.
+
+On the Plummer rdfs drive, you will see several folders. E.G:
+
+- Projects
+- Presentations
+- Posters
+- Ordering
+
+For the purposes of this document, we are mostly concerned only the 'Projects' folder.
+
+
+## Projects
+
+For the purpose of this document we use project in the computational sense which roughly translates to 'experiment' in biologist speak.
+An example of a project in this context might be annotating a genome, sequencing a genome, a differential transcriptomics analysis, or cloning a gene.
+The result of one project can become the foundation of another project (e.g. a more detailed analysis of a differentially transcribed gene).
+Essentially, data is stored as a series of results from numerous projects.
+
+All project specific data lives in the 'Projects' folder.
+Each project goes in its own folder with the project start-date (in reverse) followed by a dash and then a short title.
+For example `20150427-MyGreatProject` would be a good project folder name.
+Note that the start-date is arbitrary, it is simply meant to keep the folders ordered chronologically and to avoid naming conflicts (there are only so many short titles).
+If you don't remember the start-date, simply use todays date, it isn't too important.
+
+Project folders have a standard structure shown below.
+
+```
+20150427-ExampleProject
+├── data
+│   ├── my_genome.fasta
+│   └── my_genome.fasta.txt
+├── README.txt
+├── step01
+│   ├── atg123_primers.fasta
+│   └── atg123_primers.fasta.txt
+├── step02
+│   ├── atg123_gel_image.jpeg
+│   └── atg123_gel_image.jpeg.txt
+└── step03
+    ├── atg123_sequenced.abi
+    ├── atg123_sequenced.abi.txt
+    ├── atg123_sequenced.fasta
+    └── atg123_sequenced.fasta.txt
+```
