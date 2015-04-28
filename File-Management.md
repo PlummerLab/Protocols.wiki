@@ -39,14 +39,14 @@ Essentially, data is stored as a series of results from numerous projects.
 
 All project specific data lives in the 'Projects' folder.
 Each project goes in its own folder with the project start-date (in reverse) followed by a dash and then a short title.
-For example `20150427-MyGreatProject` would be a good project folder name.
+For example `2015-04-27-MyGreatProject` would be a good project folder name.
 Note that the start-date is arbitrary, it is simply meant to keep the folders ordered chronologically and to avoid naming conflicts (there are only so many short titles).
 If you don't remember the start-date, simply use todays date, it isn't too important.
 
 Project folders have a standard structure as shown below.
 
 ```
-20150427-ExampleProject
+2015-04-27-ExampleProject
 ├── data
 │   ├── my_genome.fasta
 │   └── my_genome.fasta.txt
@@ -87,21 +87,21 @@ Hopefully this makes sense to people.
 
 ## File naming guidelines
 
-Don't use spaces in filenames, use `underscores_to_indicate_spaces` or use `CamelCaseToSeparateWords`.
+Avoid using spaces in filenames, use `underscores_to_indicate_spaces` or use `CamelCaseToSeparateWords`.
 
 
 ## File formats
 
-Data should be stored as plain text files wherever possible.
-Rather than saving your tables as an excel spreadsheet, save it as a [CSV]() (or similar) file.
+Data should be stored as [plain text files](http://en.wikipedia.org/wiki/Plain_text) wherever possible.
+Rather than saving your tables as an excel spreadsheet, save it as a [comma-separated values (CSV)](http://en.wikipedia.org/wiki/Comma-separated_values) (or similar) file.
 Microsoft word (.docx or .doc) is never an acceptable data storage format.
 
-Use utf8 text encoding for all of your plain text documents when you have a choice.
+Use [UTF-8](http://en.wikipedia.org/wiki/UTF-8) text encoding for all of your plain text documents when you have a choice.
 This is the current standard encoding in computing and will guarantee that everyone can read the file.
-For most applications this will be the default encoding, but some programs (like excel) _might_ save to CSV using an older format such as ANSI.
-Likewise, if you try to view a CSV file in excel and it looks like gibberish, make sure that you set the encoding to utf8 when reading the file.
+For most applications this will be the default encoding, but some programs (like excel) _might_ save to CSV using an older format such as [ASCII](http://en.wikipedia.org/wiki/ASCII).
+Likewise, if you try to view a CSV file in excel and it looks like gibberish, make sure that you set the encoding to UTF8 when reading the file.
 
-Obviously, for things like BAM files you don't necessarily need to convert them to SAM format for storage (though it might be worth considering).
+Obviously, for things like BAM files you don't necessarily need to convert them to the plain text equivalent format (SAM) for storage.
 
 
 ## Finally
