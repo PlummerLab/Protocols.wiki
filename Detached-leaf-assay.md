@@ -1,5 +1,5 @@
 # Pathogenicity testing of _Venturia inaequalis_ by detached leaf assay
-
+**bold**
 
 Originally described and validated in Nicholson et al. [\(1972\)](#Nicholson1972) this protocol is based on Conolly [\(2002\)](#Conolly2002).
 
