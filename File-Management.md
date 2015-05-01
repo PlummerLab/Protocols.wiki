@@ -55,6 +55,7 @@ Things to include in the README might be:
 - An overview of the project
   - What are you trying to do?
   - What kind of data will you end up with?
+- List of contributors and what they did
 - The organism(s) used during the project
   - Where are they from?
   - Isolate numbers
