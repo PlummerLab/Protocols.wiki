@@ -157,7 +157,17 @@ Here see that a project can be organised into a logical structure where we catal
 
 ## File naming guidelines
 
-If your file is likely to accessed by command line users, avoid using spaces in filenames.
+See the notes from [Andrew Robinson](https://docs.google.com/document/d/1MnySbZtWXX8jksXaM9xN7BvWutOAzJj5TwLkvW2rhu8/) for more on file naming guidelines.
+The main points are:
+
+- Put important words first
+- Group related files by shared keywords
+- Use date stamps (e.g. `2015-05-01`) instead of version or revision numbers
+- Avoid generic terms.
+  Words like document or stuff aren't useful.
+  Be descriptive so that you can find things easily later.
+
+I would also add that if your file is likely to accessed by command line users, avoid using spaces or brackets in filenames.
 Consider using `underscores_to_indicate_spaces` or `CamelCaseToSeparateWords` instead.
 
 
