@@ -184,14 +184,16 @@ Obviously, for things like BAM files you don't necessarily need to convert them 
 
 Suppose you have a large table and you want to remove or add some rows, how would you keep track of this?
 Try to make a specific note of what you have changed.
-For programmers, you might be best adding or removing files in a script so that you and others can re-apply the changes reproducibly.
+For programmers, you might add or remove data using a script so that you and others can re-apply the changes reproducibly.
 For those who like to click you might create a mini-table showing the rows that you have added or deleted, or you might describe the specific row numbers that you changed.
 
 This might seem trivial, but consider a project where you are filtering BLAST results in a table or manually curating gene models in a GFF file.
 Details like this will help you and others understand what has happened and why.
 Some US government bodies already require information like this for evidence based policy submissions or drug approval applications.
 We can probably expect the same here in the future.
-
+See the general topic of [reproducible research](http://biostatistics.oxfordjournals.org/content/10/3/405.full) for more on this.
+The bottom line is that both your lab work **and** your data analysis should be reproducible.
+ 
 
 ## Contribute to this document
 
