@@ -2,10 +2,10 @@ Here we describe the file naming and organisation standards used by Kim Plummer'
 The bottom line of this document is to address the following concerns:
 
 - If you don't know what a file is, you can't use it
-- If no one else knows what your data is, they can't use it
-- If your data is not organised well, it will probably get lost
+- If no one else knows what your data are, they can't use them
+- If your data are not organised well, they will probably get lost
 
-The solution is to treat your data exactly as if it were a biological sample.
+The solution is to treat your data exactly as if they were a biological sample.
 These guidelines demonstrate how you and other members of the Plummer research group can:
 
 - Label data well
@@ -14,37 +14,73 @@ These guidelines demonstrate how you and other members of the Plummer research g
 
 The benefits of this standard relies on everyone **adhering to them**, so please do.
 
+This documents is based on the [recommendations provided by Andrew Robinson](https://docs.google.com/document/d/1MnySbZtWXX8jksXaM9xN7BvWutOAzJj5TwLkvW2rhu8/edit#heading=h.1xvh5ecivqmj) in April 2015.
 
 ## File storage
 
 The primary file storage service is the La Trobe [research data storage](http://www.latrobe.edu.au/eresearch/services/storage) \(rdfs\) system.
 For instructions on connecting to the rdfs drive see the 'Connecting to the Plummer drive' protocol.
 
-On the Plummer rdfs drive, you will see several folders. E.G:
-
-- Projects
-- Presentations
-- Posters
-- Ordering
-
-For the purposes of this document, we are mostly concerned only the 'Projects' folder.
-
 
 ## Projects
 
-For the purpose of this document we use project in the computational sense which roughly translates to 'experiment' in biologist speak.
+For the purpose of this document we use project in the IT sense which roughly translates to 'experiment' in biologist speak.
 An example of a project in this context might be annotating a genome, sequencing a genome, a differential transcriptomics analysis, or cloning a gene.
 The result of one project can become the foundation of another project (e.g. a more detailed analysis of a differentially transcribed gene).
-Essentially, data is stored as a series of results from numerous projects.
+Essentially, data are stored as a series of results from numerous projects.
 
-All project specific data lives in the 'Projects' folder.
+All project specific data lives in the `Projects` folder.
 Each project goes in its own folder with the project start-date (in reverse) followed by a dash and then a short title.
-For example `2015-04-27-MyGreatProject` would be a good project folder name.
+For example `2015-04-27-AvrRvi5_cloning` would be a good project folder name.
 Note that the start-date is arbitrary, it is simply meant to keep the folders ordered chronologically and to avoid naming conflicts (there are only so many short titles).
 If you don't remember the start-date, simply use todays date, it isn't too important.
 
-Project folders have a standard structure as shown below.
 
+### The project `README`
+
+Every project should contain a `README.txt` file to describe the project in general.
+
+We use plain text description files so that everyone can read the files regardless of their operating system, available software or method of access (you can't really read a word document via a terminal connection to a server).
+If you are looking for a simple way to introduce some basic formatting to the document to make things clearer I suggest looking at the [markdown syntax](https://help.github.com/articles/markdown-basics/).
+Note that it is inteded for conversion to HTML but it is still easily read as plain text.
+
+Things to include might be:
+
+- Any long title that you want to use for the project
+- An overview of the project
+  - What are you trying to do?
+  - What kind of data will you end up with?
+- The organism(s) used during the project
+  - Where are they from?
+  - Isolate numbers
+  - # of generations from passage (where relevant)
+- The originating data used
+  - Where is it from
+  - Permissions or restrictions associated with it
+- Other material associate with this project
+  - Papers
+  - Presentations
+  - Theses
+  - Lab books
+  - Submissions to public databases 
+- Permissions associates with the results.
+  That is, are we free to share this information with collaborators or the public?
+
+### Directory structure
+The structure of the projects directory depends on the complexity of the project.
+For a simple project, you might only need to have 1 subfolder to contain your results.
+
+```
+2015-04-27-example_project
+├── README.txt
+└── step-01-growth_rate_invitro
+    ├── vivp_growth_rate_in_vitro.csv
+    └── vivp_growth_rate_in_vitro.csv.txt
+```
+
+ 
+
+Project folders have a standard structure as shown below.
 ```
 2015-04-27-ExampleProject
 ├── data
