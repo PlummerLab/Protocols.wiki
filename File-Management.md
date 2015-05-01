@@ -21,10 +21,16 @@ This documents is based on the [recommendations provided by Andrew Robinson](htt
 The primary file storage service is the La Trobe [research data storage](http://www.latrobe.edu.au/eresearch/services/storage) \(rdfs\) system.
 For instructions on connecting to the rdfs drive see the 'Connecting to the Plummer drive' protocol.
 
+Avoid editing files directly on the rdfs drives.
+The plummer drive should be treated as a backup drive.
+Instead, copy the folders/files that you are using to a local directory and edit it there, then copy the edited files back.
+This should help prevent file corruption and loss of data.
+Also consider using versions of files if you are manually editing files \([see Andrew's notes for more on this](https://docs.google.com/document/d/1MnySbZtWXX8jksXaM9xN7BvWutOAzJj5TwLkvW2rhu8/edit)\).
+
 
 ## Projects
 
-For the purpose of this document we use project in the IT sense which roughly translates to 'experiment' in biologist speak.
+For the purpose of this document we use the term 'project' in the IT sense which roughly translates to 'experiment' in biologist speak.
 An example of a project in this context might be annotating a genome, sequencing a genome, a differential transcriptomics analysis, or cloning a gene.
 The result of one project can become the foundation of another project (e.g. a more detailed analysis of a differentially transcribed gene).
 Essentially, data are stored as a series of results from numerous projects.
@@ -90,14 +96,13 @@ my_sequence.fasta.txt  # descriptor
 I can imagine a situation where describing each file individually would become painful.
 In this case you might have a descriptor file that describes a group of files with a name that makes it clear that it refers to all of the those files.
 The main thing is that it should be clear to **everyone** what files a descriptor refers to.
-For this reason it is desirable to have a descriptor for each file.
 
 
 ### The `data` folder
 
 The `data` folder is where the results of previous projects that the current project depends on are kept.
 All data files in this directory should be considered to be (if not explicitly made) read-only.
-All data files should have a descriptor file describing _at least_ where the data came from (which project, which database, which collaborator, which version), sharing permission and what the data is.
+All data files should have a descriptor file describing _at least_ where the data came from (which project, which database, which collaborator, which version), sharing permission and what the data are.
 
 
 ### Directory structure
@@ -173,6 +178,19 @@ What saving a text file (especially in windows) look for a section that says 'en
 Likewise, if you try to view a CSV file in excel and it looks like gibberish, make sure that you set the encoding to UTF-8 when reading the file.
 
 Obviously, for things like BAM files you don't necessarily need to convert them to the plain text equivalent format (SAM) for storage.
+
+
+## Manually editing files
+
+Suppose you have a large table and you want to remove or add some rows, how would you keep track of this?
+Try to make a specific note of what you have changed.
+For programmers, you might be best adding or removing files in a script so that you and others can re-apply the changes reproducibly.
+For those who like to click you might create a mini-table showing the rows that you have added or deleted, or you might describe the specific row numbers that you changed.
+
+This might seem trivial, but consider a project where you are filtering BLAST results in a table or manually curating gene models in a GFF file.
+Details like this will help you and others understand what has happened and why.
+Some US government bodies already require information like this for evidence based policy submissions or drug approval applications.
+We can probably expect the same here in the future.
 
 
 ## Contribute to this document
