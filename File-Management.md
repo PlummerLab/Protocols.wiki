@@ -19,7 +19,7 @@ This documents is based on the [recommendations provided by Andrew Robinson](htt
 ## File storage
 
 The primary file storage service is the La Trobe [research data storage](http://www.latrobe.edu.au/eresearch/services/storage) \(rdfs\) system.
-For instructions on connecting to the rdfs drive see the 'Connecting to the Plummer drive' protocol.
+For instructions on connecting to the rdfs drive see the [Connecting to the Plummer drive](https://github.com/PlummerLab/Protocols/wiki/Connecting-to-the-Plummer-drive) protocol.
 
 Avoid editing files directly on the rdfs drives.
 The plummer drive should be treated as a backup drive.
