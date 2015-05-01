@@ -12,25 +12,20 @@ These guidelines demonstrate how you and other members of the Plummer research g
 - Know where data is kept
 - Keep data safe
 
-The benefits of this standard relies on everyone **adhering to them**, so please do.
+The benefits of these standards rely on everyone **adhering to them**, so please do.
 
-This documents is based on the [recommendations provided by Andrew Robinson](https://docs.google.com/document/d/1MnySbZtWXX8jksXaM9xN7BvWutOAzJj5TwLkvW2rhu8/edit) in April 2015.
+This document is based on the [recommendations provided by Andrew Robinson](https://docs.google.com/document/d/1MnySbZtWXX8jksXaM9xN7BvWutOAzJj5TwLkvW2rhu8/edit) in April 2015.
 
 ## File storage
 
 The primary file storage service is the La Trobe [research data storage](http://www.latrobe.edu.au/eresearch/services/storage) \(rdfs\) system.
 For instructions on connecting to the rdfs drive see the [Connecting to the Plummer drive](https://github.com/PlummerLab/Protocols/wiki/Connecting-to-the-Plummer-drive) protocol.
 
-Avoid editing files directly on the rdfs drives.
-The plummer drive should be treated as a backup drive.
-Instead, copy the folders/files that you are using to a local directory and edit it there, then copy the edited files back.
-This should help prevent file corruption and loss of data.
-Also consider using versions of files if you are manually editing files \([see Andrew's notes for more on this](https://docs.google.com/document/d/1MnySbZtWXX8jksXaM9xN7BvWutOAzJj5TwLkvW2rhu8/edit)\).
-
 
 ## Projects
 
-For the purpose of this document we use the term 'project' in the IT sense which roughly translates to 'experiment' in biologist speak.
+For the purpose of this document we take the term 'project' to mean something that produces one or a few specific datasets that can be easily separated from the procedures of other projects.
+You can think of it as a bit like a biological experiment.
 An example of a project in this context might be annotating a genome, sequencing a genome, a differential transcriptomics analysis, or cloning a gene.
 The result of one project can become the foundation of another project (e.g. a more detailed analysis of a differentially transcribed gene).
 Essentially, data are stored as a series of results from numerous projects.
@@ -55,7 +50,7 @@ Things to include in the README might be:
 - An overview of the project
   - What are you trying to do?
   - What kind of data will you end up with?
-- List of contributors and what they did
+- A list of contributors and what they did
 - The organism(s) used during the project
   - Where are they from?
   - Isolate numbers
@@ -63,14 +58,14 @@ Things to include in the README might be:
 - The originating data used
   - Where is it from
   - Permissions or restrictions associated with it
-- Other material associate with this project
+- Materials or communications associated with this project
   - Papers
   - Presentations
   - Theses
   - Lab books
   - Submissions to public databases
   - Git repositories or similar
-- Permissions associates with the results.
+- Permissions associated with the results.
   That is, are we free to share this information with collaborators or the public?
 
 
@@ -79,10 +74,10 @@ Things to include in the README might be:
 For each data file there should be a plain text file describing:
 
 - What the data is.
-- What procedure you used to create this file or where it came from (e.g. X database on this date, database version 1).
+- What procedure you used to create this file or where it came from (e.g. this database on this date, database version 1).
   If describing the procedure, this should include both a plain language description of what happened and the specific commands (code or clicks) used.
-- Software used to produce the file (including version numbers).
-- Models of any instruments used to produce the data (E.G. which sequencing platform, which library kit etc).
+- Software used to produce the file (including version numbers or commit numbers).
+- Models of any instruments used to produce the data (e.g. which sequencing platform, which library kit etc).
 - Any other files that were required to produce this file.
 - The date that the file was created (as yyyy-mm-dd).
 
@@ -110,13 +105,16 @@ All data files should have a descriptor file describing _at least_ where the dat
 
 The structure of the projects directory depends on the complexity of the project.
 Use step based subfolders to organise your project and emphasise the procedure that you used.
+Step folders should be named with sequential numbers followed by a dash and a short title.
+Add leading zeroes to the numbers to keep the folders ordered properly.
+For example `01` will still be ordered before `11`.
 
-For a simple project, you might only need to have 1 subfolder to contain your results.
+For a simple project, you might only need to have 1 subfolder to contain your results and you might decide to omit the step number.
 
 ```
 2015-04-27-example_project
 ├── README.txt
-└── step-01-growth_rate_invitro
+└── growth_rate_invitro
     ├── growth_rate_in_vitro.csv
     └── growth_rate_in_vitro.csv.txt
 ```
@@ -129,13 +127,13 @@ Whereas a more complex project might have multiple subfolders.
 │   ├── my_genome.fasta
 │   └── my_genome.fasta.txt
 ├── README.txt
-├── step-01-primer_design
+├── 01-primer_design
 │   ├── atg123_primers.fasta
 │   └── atg123_primers.fasta.txt
-├── step-02-pcr_electrophoresis
+├── 02-pcr_electrophoresis
 │   ├── atg123_gel_image.jpeg
 │   └── atg123_gel_image.jpeg.txt
-└── step-03-sequencing
+└── 03-sequencing
     ├── atg123_sequenced.abi
     ├── atg123_sequenced.abi.txt
     ├── atg123_sequenced.fasta
@@ -143,15 +141,14 @@ Whereas a more complex project might have multiple subfolders.
 ```
 
 This sample project involves a PCR amplification followed by sanger sequencing.
-
-In `step-01` we have the results of step 1. 
+In step `01` we have the results of step 1.
 We have designed some primers using `my_genome.fasta` to amplify atg123.
-In `step-02` we have amplified atg123 and visualised it in a gel.
+In step `02` we have amplified atg123 and visualised it in a gel.
 Gel images count as data, so include it and add a descriptor file.
-Finally, in `step-03` we have sent off the PCR product for sanger sequencing and have included the returned results.
-If your sequencing provider just gave you the chromatogram, you might need to add another step to get the actual sequence.
+Finally, in step `03` we have sent off the PCR product for sanger sequencing and have included the returned results.
+If your sequencing provider just gave you the chromatogram, you might have needed to add another step to get the actual sequence.
 
-Here see that a project can be organised into a logical structure where we catalogue intermediate files and build on data from previous steps or projects to produce new data.
+Here we see that a project can be organised into a logical structure where we catalogue intermediate files and build on data from previous steps or projects to produce new data.
 
 **Does it warrant a new step?** If you require data from the same step to generate something else, it needs to be in a separate step. 
 
@@ -178,17 +175,24 @@ Data should be stored as [plain text files](http://en.wikipedia.org/wiki/Plain_t
 
 Rather than saving your tables as an excel spreadsheet, save it as a [comma-separated values (CSV)](http://en.wikipedia.org/wiki/Comma-separated_values) (or similar) file.
 This allows users of R, excel, and SPSS to use the table.
+It also means that in 10 years when the software formats change, we can still access the data.
+
+Export any software specific or binary files to a plain text version.
+In CLC workbench, for example, export sequence data as fasta and GFF formatted files.
+Again, this means that everyone can use these data and we can still read them years down the line.
+
+There are possible exceptions to these rules.
+For example, where a binary format has become the standard for working with data and is supported by many software, you might as well just leave it as the binary format.
+BAM would be a good example of a file format that you wouldn't necessarily need to convert to the plain text equivalent format (SAM; though it might be worth considering for long-term storage).
 
 Microsoft word (.docx or .doc) is not a good data storage format.
 
 Use [UTF-8](http://en.wikipedia.org/wiki/UTF-8) text encoding for all of your plain text documents when you have a choice.
 Unicode is generally the preferred text encoding and UTF-8 is the current web and unix unicode default.
-Windows OS tends to use ANSI text encoding by default; however, this older format is not supported by some programs (e.g. Unix based bioinformatics programs).
+Windows OS tends to use ANSI text encoding by default; however, this older format is not supported by some programs (e.g. some unix based bioinformatics programs).
 
-What saving a text file -- especially in windows -- look for a section that says 'encoding' and look for an UTF-8 option to save in the better format.
+When saving a text file -- especially in windows -- look for a section that says 'encoding' and look for an UTF-8 option to save in the preferred format.
 Likewise, if you try to view a CSV file in excel and it looks like gibberish, make sure that you set the encoding to UTF-8 when reading the file.
-
-Obviously, for things like BAM files you don't necessarily need to convert them to the plain text equivalent format (SAM) for storage.
 
 
 ## Manually editing files
