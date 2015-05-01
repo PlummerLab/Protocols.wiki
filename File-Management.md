@@ -14,7 +14,7 @@ These guidelines demonstrate how you and other members of the Plummer research g
 
 The benefits of this standard relies on everyone **adhering to them**, so please do.
 
-This documents is based on the [recommendations provided by Andrew Robinson](https://docs.google.com/document/d/1MnySbZtWXX8jksXaM9xN7BvWutOAzJj5TwLkvW2rhu8/edit#heading=h.1xvh5ecivqmj) in April 2015.
+This documents is based on the [recommendations provided by Andrew Robinson](https://docs.google.com/document/d/1MnySbZtWXX8jksXaM9xN7BvWutOAzJj5TwLkvW2rhu8/edit) in April 2015.
 
 ## File storage
 
@@ -116,8 +116,8 @@ For a simple project, you might only need to have 1 subfolder to contain your re
 2015-04-27-example_project
 ├── README.txt
 └── step-01-growth_rate_invitro
-    ├── vivp_growth_rate_in_vitro.csv
-    └── vivp_growth_rate_in_vitro.csv.txt
+    ├── growth_rate_in_vitro.csv
+    └── growth_rate_in_vitro.csv.txt
 ```
 
 Whereas a more complex project might have multiple subfolders.
@@ -181,10 +181,10 @@ This allows users of R, excel, and SPSS to use the table.
 Microsoft word (.docx or .doc) is not a good data storage format.
 
 Use [UTF-8](http://en.wikipedia.org/wiki/UTF-8) text encoding for all of your plain text documents when you have a choice.
-Unicode is generally the preferred text encoding and UTF-8 is the current web and unix unicode standard.
-Windows OS tends to use ANSI text encoding by default, however, this older format is not supported by some programs (e.g. Unix based bioinformatics programs).
+Unicode is generally the preferred text encoding and UTF-8 is the current web and unix unicode default.
+Windows OS tends to use ANSI text encoding by default; however, this older format is not supported by some programs (e.g. Unix based bioinformatics programs).
 
-What saving a text file (especially in windows) look for a section that says 'encoding' and look for an UTF-8 option to save in the better format.
+What saving a text file -- especially in windows -- look for a section that says 'encoding' and look for an UTF-8 option to save in the better format.
 Likewise, if you try to view a CSV file in excel and it looks like gibberish, make sure that you set the encoding to UTF-8 when reading the file.
 
 Obviously, for things like BAM files you don't necessarily need to convert them to the plain text equivalent format (SAM) for storage.
