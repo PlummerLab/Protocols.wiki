@@ -4,7 +4,7 @@ If data is lost you can contact ICT or [submit a form](https://intranet.latrobe.
 
 ## Connecting to the Plummer drive
 
-You can connect to the server via your operating system graphical filesystem \(see [here](http://www.latrobe.edu.au/research-infrastructure/eresearch/eresearch-downloads/How-to-Map-my-Research-Project-or-Lab-Drive.pdf) for instructions for Windows and MacOS\).
+You can connect to the server via your operating system graphical filesystem \(see [here](http://www.latrobe.edu.au/research-infrastructure/eresearch/services/storage) for instructions for Windows and MacOS\).
 Linux users can also connect using a similar procedure as MacOS.
 
 The address to the server is:
@@ -36,4 +36,4 @@ For linux users, the GNOME 3+ VPN works fine, otherwise any openvpn client works
 
 ## Adding users to the research group
 
-Instructions for adding new users to the research group can be found [here](http://www.latrobe.edu.au/eresearch/eresearch-downloads/How-to-Add-People-to-my-Research-Lab-or-Project.pdf). 
+Instructions for adding new users to the research group can be found [here](http://www.latrobe.edu.au/research-infrastructure/eresearch/eresearch-downloads/How-to-Add-People-to-my-Research-Lab-or-Project.pdf). 
