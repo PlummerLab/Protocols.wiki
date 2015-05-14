@@ -165,8 +165,17 @@ The main points are:
   Words like document or stuff aren't useful.
   Be descriptive so that you can find things easily later.
 
-I would also add that if your file is likely to accessed by command line users, avoid using spaces or brackets in filenames.
-Consider using `underscores_to_indicate_spaces` or `CamelCaseToSeparateWords` instead.
+**Be friendly to your UNIX friends!** try to stick to the following characters for your filenames and directories:
+
+- a-z
+- A-Z
+- 0-9
+- underscore (_)
+- dash (-)
+- period (.)
+
+Other characters can mean that in the command line we have to escape them or they might even run commands and cause problems big for us. Notice that the space character is not included in this list for the same reasons.
+Consider using `underscores_to_indicate_spaces` or `CamelCaseToSeparateWords` instead of whitespace.
 
 
 ## File formats
