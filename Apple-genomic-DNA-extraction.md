@@ -21,7 +21,7 @@
 - 1% (v/v) β-mercaptoethanol
 
 ## Procedure
-μβ°
+
 1. Collect samples into 1.5 mL microfuge tubes
 1. Add 5 μL of 1% (v/v) β-mercaptoethanol and grind in the tube with a small pestle
 1. Add 300 μL extraction buffer and mix by flicking the bottom of the tube
