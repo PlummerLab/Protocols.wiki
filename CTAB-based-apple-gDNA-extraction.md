@@ -52,4 +52,4 @@ Store at -80°C for long storage
 
 ## References
 
-<a name="Lodhi1994"></a>Lodhi M. A., Ye G. N., Weeden N. F., and Reisch B. I. 1994. A simple and efficient method for DNA extraction from grapevine cultivars and Vitis species. Plant Molecular Biology Reporter 12:6–13 10.1007/BF02668658 <http://link.springer.com/10.1007/BF02668658>
+<a name="Lodhi1994"></a>Lodhi M. A., Ye G. N., Weeden N. F., and Reisch B. I. 1994. A simple and efficient method for DNA extraction from grapevine cultivars and Vitis species. Plant Molecular Biology Reporter 12:6–13 doi:[10.1007/BF02668658](http://dx.doi.org/10.1007/BF02668658) <http://link.springer.com/10.1007/BF02668658>
