@@ -1,3 +1,5 @@
+This protocol was first described in [Kim _et al._ 1997](#Kim1997).
+
 ## Extraction buffer
 
 - 250 mM NaCl
@@ -50,4 +52,4 @@
 Check the 260/280 absorbance ratio.
 It should be between 1.8 and 2.0.
 
-<a name="Kim1997"></a>Kim C. S, Lee C. H, Shin J. S, Chung Y. S and Hyung N. I 1983. “A simple and rapid method for isolation of high quality genomic DNA from fruit trees and conifers using PVP” _Nucleic Acids Research_ 25(5): 1085–1086. doi: [10.1093/nar/25.5.1085](http://dx.doi.org/10.1093/nar/25.5.1085). <http://nar.oxfordjournals.org/content/25/5/1085.long>
+<a name="Kim1997"></a>Kim C. S, Lee C. H, Shin J. S, Chung Y. S and Hyung N. I 1997. “A simple and rapid method for isolation of high quality genomic DNA from fruit trees and conifers using PVP” _Nucleic Acids Research_ 25(5): 1085–1086. doi: [10.1093/nar/25.5.1085](http://dx.doi.org/10.1093/nar/25.5.1085). <http://nar.oxfordjournals.org/content/25/5/1085.long>
