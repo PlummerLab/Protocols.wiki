@@ -31,3 +31,7 @@
 If further purification is required repeat the procedure from the chloroform:isoamylalcohol step.
 You can add 2 μL β-mercaptoethanol to the extraction buffer just before use if necessary.
 To remove RNA, add RNase and repeat the chloroform:isoamylalcohol purification steps to remove the RNase afterwards.
+
+## References
+
+Retief, E., Damm, U., Van Niekerk, J.M., Van Niekerk, J. M., McLeod, A. & Fourie, P. H. (2005) A protocol for molecular detection of _Phaeomoniella chlamydospora_ in grapevine wood. South African Journal of Science 101, 139–142. <http://reference.sabinet.co.za/sa_epublication_article/sajsci_v101_n3_4_a12>
